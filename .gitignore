@@ -1,0 +1,9 @@
+# docker-stacks (simon-g72) local ignores
+.env
+data/
+*.swo
+coverage/
+*.log
+*.bak
+build/
+.vscode/
