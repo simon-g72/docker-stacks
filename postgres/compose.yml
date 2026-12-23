@@ -1,0 +1,8 @@
+# configured for docker-stacks (simon-g72)
+services:
+  db:
+    image: postgres:16-alpine
+    ports:
+      - '5432:5432'
+    environment:
+      POSTGRES_PASSWORD: dev
